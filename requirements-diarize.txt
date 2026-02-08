@@ -1,0 +1,15 @@
+# Optional dependencies for speaker diarization (--diarize)
+# Install with: pip install -r requirements-diarize.txt
+
+-r requirements.txt
+
+huggingface_hub==0.36.2
+
+# Optional: speed up HF HTTP downloads (set env HF_HUB_ENABLE_HF_TRANSFER=1)
+hf_transfer==0.1.9
+
+whisperx==3.7.6
+pyannote.audio==3.4.0
+
+# Notes:
+# - torch/torchaudio are pulled by whisperx/pyannote; install method depends on your platform.

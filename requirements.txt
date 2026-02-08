@@ -1,0 +1,9 @@
+faster-whisper==1.1.1
+requests==2.32.3
+yt-dlp==2025.1.26
+python-dotenv==1.0.1
+
+# Notes:
+# - ffmpeg is required for audio extraction/clipping (install via brew).
+# - Speaker diarization deps are in requirements-diarize.txt
+
